@@ -690,13 +690,6 @@ impl GameApp for WinmeiWorldApp {
             });
         }
 
-        // Only send terrain_chunks on initial frame or revision change; renderer caches by revision.
-        let terrain_chunks = if self.cached_terrain_revision == 0 {
-            self.cached_terrain_chunks.clone()
-        } else {
-            Vec::new()
-        };
-
         RenderFrame {
             camera: RenderCamera::from_orbit(
                 (self.player_pos + Vec3::Y * 0.6).to_array(),
@@ -704,7 +697,7 @@ impl GameApp for WinmeiWorldApp {
                 self.camera_pitch,
                 self.camera_distance,
             ),
-            terrain_chunks,
+            terrain_chunks: self.cached_terrain_chunks.clone(),
             terrain_revision: self.cached_terrain_revision,
             debug_boxes: boxes,
             assets: AssetRenderScene::new(),
