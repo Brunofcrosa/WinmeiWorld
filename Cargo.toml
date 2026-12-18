@@ -1,0 +1,10 @@
+[package]
+name = "winmei-world"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+winmei-engine = { path = "../WinmeiEngine/crates/winmei-engine", features = ["terrain", "ui"] }

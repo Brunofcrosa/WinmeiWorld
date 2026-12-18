@@ -1,0 +1,3 @@
+# Copie este arquivo para config/local.toml (ignorado no Git) e aponte para
+# a pasta runtime dos assets privados locais do WinmeiWorld.
+assets_dir = "../AssetsPrivados/WinmeiWorld/runtime"

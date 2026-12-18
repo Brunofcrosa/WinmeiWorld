@@ -1,0 +1,8 @@
+[window]
+title = "WinmeiWorld — Starter Village"
+width = 1280
+height = 720
+
+[world]
+scene = "starter_village"
+assets_env_var = "WINMEI_WORLD_ASSETS_DIR"

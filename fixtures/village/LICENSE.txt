@@ -1,0 +1,9 @@
+CC0 1.0 Universal (Public Domain Dedication)
+
+The provisional Starter Village fixtures in this directory
+(`training_spear_fixture.glb`, `village_house_fixture.glb`, and
+`training_dummy_fixture.glb`) are generated procedurally by
+`tools/blender/rb019/generate_village_fixtures.py` using Blender 5.3.0.
+
+They contain no private assets or textures and are dedicated to the public domain
+under CC0 1.0 Universal.
