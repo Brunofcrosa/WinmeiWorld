@@ -1,0 +1,9 @@
+﻿# Politica de Assets Versionados — WinmeiWorld
+# Todo arquivo de midia/3D rastreado deve estar listado aqui com classificacao explicita:
+#   classification = "fixture_tecnica" | "publico_licenciado"
+# Arquivos > 500 KB exigem allow_over_500kb = true e justificativa/licenca.
+
+[policy]
+repo = "WinmeiWorld"
+max_unlisted_bytes = 0
+require_allowlist_over_kb = 500
